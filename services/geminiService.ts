@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 import { ExchangeRates, SearchResult } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
 
 export const fetchRatesWithGemini = async (): Promise<SearchResult> => {
   try {
