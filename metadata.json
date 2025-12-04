@@ -1,0 +1,5 @@
+{
+  "name": "TasaHoy - Venezuela",
+  "description": "Calculadora de divisas en tiempo real para Venezuela. Consulta tasas BCV (USD/EUR) y Binance (USDT) actualizadas mediante IA.",
+  "requestFramePermissions": []
+}
